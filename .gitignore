@@ -1,0 +1,17 @@
+# Power BI project
+*.pbix
+*.pbit
+*.pbix.local
+*.pbit.local
+
+# Local Power Query secrets
+src/PowerQuery/Parameters.local.pq
+
+# VS Code user settings
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# OS fluff
+.DS_Store
+Thumbs.db
